@@ -34,7 +34,7 @@
   <ul>
     <li><strong>Identificadores de Discord:</strong> ID de usuario, nombre de usuario, ID del servidor y de los canales donde se usa el Bot.</li>
     <li><strong>Datos de miembros del servidor:</strong> cuando un usuario entra al servidor, el Bot recibe ese evento para enviar el mensaje de bienvenida.</li>
-    <li><strong>Contenido de mensajes en tickets:</strong> los mensajes enviados dentro de los canales de tickets de soporte se guardan para generar el registro (transcript) del ticket al cerrarse.</li>
+    <li><strong>Contenido de mensajes en tickets:</strong> al cerrar un ticket, el Bot lee los mensajes de ese canal y genera un registro (transcript) que se publica como archivo en un canal privado del staff dentro de Discord. El Bot no guarda el contenido de los mensajes en sus propios servidores.</li>
     <li><strong>Mensajes en canales moderados:</strong> el Bot lee mensajes de ciertos canales para funciones de moderación, como evitar menciones a usuarios protegidos o reaccionar a publicaciones en el canal de compras. Estos mensajes no se almacenan.</li>
     <li><strong>Datos de licencias:</strong> claves de licencia de los plugins de Rydino Studio, el ID de Discord del propietario y datos técnicos de validación (por ejemplo, la dirección del servidor que valida la licencia).</li>
     <li><strong>Consultas de Tebex:</strong> cuando un administrador consulta una transacción, el Bot obtiene desde Tebex el nombre del jugador, el estado, el monto, los paquetes y la fecha de esa compra. Esta información se muestra en Discord y no se almacena de forma permanente.</li>
@@ -51,11 +51,11 @@
   <p>No vendemos, alquilamos ni compartimos tus datos con terceros con fines comerciales, ni los usamos para publicidad.</p>
 
   <h2>3. Dónde se almacenan</h2>
-  <p>Los datos se guardan en el servidor privado donde funciona el Bot (archivos locales y una base de datos MySQL). Solo el equipo de administración de RayoMC Network tiene acceso a ellos.</p>
+  <p>Los transcripts de tickets se guardan únicamente dentro de Discord, en un canal privado del staff. Fuera de Discord, el servidor privado del Bot solo guarda IDs de tickets abiertos, estadísticas de atención del staff y los datos de licencias (base de datos MySQL). Solo el equipo de administración de RayoMC Network tiene acceso.</p>
 
   <h2>4. Cuánto tiempo se guardan</h2>
   <ul>
-    <li><strong>Transcripts de tickets:</strong> mientras sean necesarios para dar soporte o resolver disputas.</li>
+    <li><strong>Transcripts de tickets:</strong> permanecen en el canal privado del staff en Discord mientras sean necesarios para dar soporte o resolver disputas.</li>
     <li><strong>Licencias:</strong> mientras la licencia esté activa o mientras sea necesario para su gestión.</li>
     <li><strong>Datos de tickets cuyo canal fue eliminado:</strong> se borran automáticamente.</li>
   </ul>
